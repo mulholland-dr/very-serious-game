@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://drtwwlrfwc7r2"]
+
+[ext_resource type="Script" uid="uid://bcdovusarr6iu" path="res://scripts/move_world.gd" id="1_o5qli"]
+
+[node name="Main" type="Node2D" unique_id=441749626]
+
+[node name="MainCamera" type="Camera2D" parent="." unique_id=764892277]
+position_smoothing_enabled = true
+
+[node name="WorldContainer" type="Node2D" parent="." unique_id=1039769939 node_paths=PackedStringArray("world_container")]
+script = ExtResource("1_o5qli")
+world_container = NodePath(".")
+
+[node name="Character" type="RigidBody2D" parent="." unique_id=955046832]
